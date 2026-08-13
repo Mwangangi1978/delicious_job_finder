@@ -1,11 +1,11 @@
 # Peeker.ai — Technical QA & Inbox Support Specialist (calibration example)
 
-**Fit: strong on remote + ecosystem, weaker on title + comp.** Fully remote,
+**Fit: strong on remote + ecosystem + expected comp, weaker on title.** Fully remote,
 sits inside the cold-email/GTM infrastructure world (Smartlead, Instantly,
 EmailBison, PlusVibe — two of which are already on the resume), expects API
 fluency and self-built automations, and applications go to a named human
-(conrad@peeker.ai). The title reads QA/support rather than GTM engineer, and
-$750–1k/month is low for the technical bar.
+(conrad@peeker.ai). The title reads QA/support rather than GTM engineer, but
+$750–1k/month is within ballpark I am lookng at.
 
 Use this as the shape of a ~60-point lead: worth applying to, not worth
 prioritising over a core-title match.
