@@ -62,9 +62,6 @@ MISTRAL_MODEL=open-mistral-nemo
 LLM_PROVIDER=mistral
 ```
 
-The Mistral option is the better fit if you want to use a Mistral-hosted open
-weights model instead of Claude.
-
 ## What each module does
 
 **`01_source_of_truth/`** — the only place facts live. Master resume, writing
