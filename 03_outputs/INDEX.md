@@ -5,7 +5,7 @@ This is the only module that calls an LLM.
 
 | File | What it is |
 |---|---|
-| `llm.py` | Provider wrapper. Anthropic if `ANTHROPIC_API_KEY` is set, else Mistral. One function: `complete(system, prompt)`. |
+| `llm.py` | Provider wrapper. Supports `anthropic` and `mistral`, with optional `LLM_PROVIDER` override. One function: `complete(system, prompt)`. |
 | `generate.py` | Entry point. Reads `02_leadgen/data/leads.json`, writes one folder per lead. |
 | `prompts/system.md` | The binding rules: never invent experience, write in his voice, banned phrasings, length caps. Loaded as the system prompt for every call. |
 | `prompts/brief.md` | Task prompt → `brief.md` (why it scored, what to emphasise, the gap, the specific) |

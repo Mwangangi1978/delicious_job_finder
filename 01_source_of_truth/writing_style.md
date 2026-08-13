@@ -21,9 +21,6 @@ tension: how do I make writing frictionless for myself while keeping navigation
 intuitive for readers?" Cover letters should do the same — name the thing the
 company is dealing with, then say what I'd do about it.
 
-**Em-dashes as thinking aloud**, not as decoration. Used to interrupt yourself
-with a qualifier, then continue.
-
 **Concrete over abstract.** Named tools, named numbers, named sources. When a
 claim is made, an example follows within a sentence or two.
 
@@ -45,6 +42,7 @@ generated output.
 - "I'm excited to apply", "I was thrilled to see", "I'm passionate about"
 - "leverage", "delve", "spearhead", "robust", "seamless", "dynamic", "utilize"
 - "It's not just X — it's Y"
+- Em-dashes and oxford commas usage
 - Tricolons: "faster, cheaper, and more reliable"
 - Opening with a restatement of the job title
 - Closing with "I would love the opportunity to discuss further"
