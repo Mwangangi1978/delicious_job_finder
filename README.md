@@ -84,12 +84,8 @@ problem set.
 **`04_outbound/`** — sends via Gmail SMTP app password where a contact email
 exists, otherwise writes a ready-to-paste draft. Dry-run by default.
 
-## Design notes
+## Notes
 
-Lead generation deliberately uses keyless public APIs rather than a paid
-scraper. It means anyone can clone this repo and get real leads in one command,
-and it removes the single most common source of demo failure. An Apify X
-scraper is the obvious second source and slots in as another function in
-`02_leadgen/sources.py` returning the same dict shape.
+Lead generation deliberately uses keyless public APIs for now. Might update with integrations in future iterations.
 
-See `CLAUDE.md` for the module contracts and generation rules.
+Signed: @Mwangangi1978
