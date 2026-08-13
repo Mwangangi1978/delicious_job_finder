@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated artifacts contain real company names and drafted outreach.
+# Keep the folders, ignore the contents.
+03_outputs/generated/*
+!03_outputs/generated/.gitkeep
+04_outbound/outbox/*
+!04_outbound/outbox/.gitkeep
+04_outbound/sent_log.json
+02_leadgen/data/leads.json
+02_leadgen/data/leads.csv
