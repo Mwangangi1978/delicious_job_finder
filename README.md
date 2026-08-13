@@ -47,8 +47,7 @@ Module 2 needs no API keys at all — it reads four public job APIs
 ### Provider selection
 
 The pipeline supports either Anthropic Claude or Mistral. If you do not set
-`LLM_PROVIDER`, it auto-selects whichever API key is present. If both are set,
-Anthropic wins by default unless you force `LLM_PROVIDER=mistral`.
+`LLM_PROVIDER`, it auto-selects whichever API key is present.
 
 ```env
 # Anthropic path
